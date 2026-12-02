@@ -76,6 +76,40 @@
       margin: 0 auto;
     }
 
+    /* Features */
+    .features {
+      padding: 0 0 80px;
+    }
+
+    .features h2 {
+      font-size: 1.75rem;
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-card {
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: 24px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.125rem;
+      color: var(--color-primary);
+      margin-bottom: 8px;
+    }
+
+    .feature-card p {
+      color: var(--color-muted);
+      font-size: 0.95rem;
+    }
+
     /* Footer */
     .site-footer {
       border-top: 1px solid var(--color-border);
@@ -92,6 +126,10 @@
 
       .hero h1 {
         font-size: 1.875rem;
+      }
+
+      .features {
+        padding-bottom: 56px;
       }
     }
   </style>
@@ -114,6 +152,30 @@
           right person, track their status, and make sure no customer is ever left
           waiting, without the complexity or cost of big enterprise tools.
         </p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>Easy ticket submission</h3>
+            <p>Customers submit a request in seconds and instantly get a ticket number to follow up on.</p>
+          </div>
+          <div class="feature-card">
+            <h3>One shared inbox</h3>
+            <p>Support agents see every ticket in a single inbox, so nothing slips through the cracks.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Email replies</h3>
+            <p>Agents reply right from Deskora, and the customer receives the answer by email.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Private workspaces</h3>
+            <p>Each company gets its own private workspace, keeping its tickets and team separate.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
